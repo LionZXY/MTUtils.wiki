@@ -13,7 +13,7 @@
 
 --
 
-> `int` `getIntFromString(String);`  
+> `int` `getIntFromString(String)`  
 
 Features and description.  
 
