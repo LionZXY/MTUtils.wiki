@@ -1,1 +1,1 @@
-If you find an error, issue, or just want to suggest some improvements - [[contact us|https://github.com/LionZXY/MTUtils/issues]].
+If you find an error, issue, or just want to suggest some improvements - [[contact us|https://github.com/LionZXY/MTUtils/issues/new]].
