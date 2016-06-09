@@ -16,11 +16,11 @@
 > `int` `getIntFromString(String);`  
 
 Features and description.  
-
+```java
     val a = MTUtils.getIntFromString("6") as int;  
     var b as int;
     b = MTUtils.getIntFromString("-3");
-
+```
 --
 
 > `float` `getFloatFromString(String);`  
