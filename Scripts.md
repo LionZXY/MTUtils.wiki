@@ -16,18 +16,23 @@
 > `int` `getIntFromString(String);`  
 
 Features and description.  
+
 ```java
-    val a = MTUtils.getIntFromString("6") as int;  
-    var b as int;
-    b = MTUtils.getIntFromString("-3");
+val a = MTUtils.getIntFromString("6") as int;  
+var b as int;
+b = MTUtils.getIntFromString("-3");
 ```
 --
 
 > `float` `getFloatFromString(String);`  
 
-    val a = MTUtils.getFloatFromString("4.2") as float;
-    var b as float;
-    b = MTUtils.getFloatFromString("2.4");
+Features and description.  
+
+```java
+val a = MTUtils.getFloatFromString("4.2") as float;
+var b as float;
+b = MTUtils.getFloatFromString("2.4");
+````
 
 --
 
@@ -35,9 +40,11 @@ Features and description.
 
 Features and description.  
 
-    val a = MTUtils.getStringFromInt(6) as String;  
-    var b as String;
-    b = MTUtils.getStringFromInt(-3);
+```java
+val a = MTUtils.getStringFromInt(6) as String;  
+var b as String;
+b = MTUtils.getStringFromInt(-3);
+```
 
 --
 
@@ -45,9 +52,11 @@ Features and description.
 
 Features and description.  
 
-    val a = MTUtils.getStringFromFloat(4.2) as String;
-    var b as String;
-    b = MTUtils.getStringFromFloat(2.4);
+```java
+val a = MTUtils.getStringFromFloat(4.2) as String;
+var b as String;
+b = MTUtils.getStringFromFloat(2.4);
+```
 
 --
 
@@ -55,9 +64,11 @@ Features and description.
 
 Features and description.  
 
-    val a = MTUtils.getStringFromFormattedText(format.green("Something")) as IFormattedText;  
-    var b as IFormattedText;
-    b = MTUtils.getStringFromFormattedText(format.red("Nothing"));
+```java
+val a = MTUtils.getStringFromFormattedText(format.green("Something")) as IFormattedText;  
+var b as IFormattedText;
+b = MTUtils.getStringFromFormattedText(format.red("Nothing"));
+```
 
 --
 
@@ -65,9 +76,11 @@ Features and description.
 
 Features and description.  
 
-    val a = MTUtils.getStringFromFormattedString(format.green("Something")) as IMCFormattedString;  
-    var b as IMCFormattedString;
-    b = MTUtils.getStringFromFormattedString(format.red("Nothing"));
+```java
+val a = MTUtils.getStringFromFormattedString(format.green("Something")) as IMCFormattedString;  
+var b as IMCFormattedString;
+b = MTUtils.getStringFromFormattedString(format.red("Nothing"));
+```
 
 ---
 
