@@ -1,7 +1,7 @@
 #### Imports
 Мод содержит следующие классы, доступные для импорта:  
   
-`import mods.MTUtils;`  
+`import mods.MTUtils.Utils;`  
 `import mods.MTUtils.NBT;`  
 `import mods.MTUtils.WorldData;`  
 `import mods.MTUtils.GlobalData;`  
