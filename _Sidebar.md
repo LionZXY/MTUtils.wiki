@@ -1,9 +1,9 @@
 ###### MTUtils
 - [[Home|https://github.com/LionZXY/MTUtils/wiki]]
 + [[Working with Blocks|https://github.com/LionZXY/MTUtils/wiki/Working with Blocks]]
-  - [[UBC Integration|https://github.com/LionZXY/MTUtils/wiki/UBC Integration]]
   - [[Block Properties|https://github.com/LionZXY/MTUtils/wiki/Block Properties]]
   - [[Block Drops|https://github.com/LionZXY/MTUtils/wiki/Block Drops]]
+  - [[UBC Integration|https://github.com/LionZXY/MTUtils/wiki/UBC Integration]]
 + [[Scripts|https://github.com/LionZXY/MTUtils/wiki/Scripts]]
   - [[Imports|https://github.com/LionZXY/MTUtils/wiki/Scripts#Imports]]
   - [[Data types conversion|https://github.com/LionZXY/MTUtils/wiki/Scripts#data-types-conversion]]
