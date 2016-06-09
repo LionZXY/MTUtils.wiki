@@ -9,4 +9,4 @@
   - [[Data types conversion|https://github.com/LionZXY/MTUtils/wiki/Scripts#data-types-conversion]]
   - [[Utilities|https://github.com/LionZXY/MTUtils/wiki/Scripts#utilities]]
   - [[Working with NBT|https://github.com/LionZXY/MTUtils/wiki/Scripts#working-with-nbt]]
-  - [[Saving custom data|https://github.com/LionZXY/MTUtils/wiki/Scripts#saving-custom-data]]
+  - Saving custom data
