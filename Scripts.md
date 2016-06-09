@@ -86,8 +86,6 @@ b = MTUtils.getStringFromFormattedString("Nothing");
 
 #### Utilities
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/2rL4sBBeCog/0.jpg)](http://www.youtube.com/watch?v=2rL4sBBeCog)
-
 ---
 
 #### Working with NBT
