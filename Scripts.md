@@ -1,8 +1,8 @@
 #### Imports
 Мод содержит следующие классы, доступные для импорта:  
   
-`import mods.MTUtils;` - Основной класс мода.  
-`import mods.MTUtils.NBT;` - Класс работы с NBT.  
+`import mods.MTUtils;`  
+`import mods.MTUtils.NBT;`  
 `import mods.MTUtils.WorldData;`  
 `import mods.MTUtils.GlobalData;`  
 
@@ -41,38 +41,42 @@ Features and description.
 
 --
 
-> `int` `getIntFromString(String);`  
+> `String` `getStringFromFloat(float);`  
 
 Features and description.  
 
-    val a = MTUtils.getIntFromString("6") as int;  
-    var b as int;
-    b = MTUtils.getIntFromString("-3");
-
+    val a = MTUtils.getStringFromFloat(4.2) as String;
+    var b as String;
+    b = MTUtils.getStringFromFloat(2.4);
 
 --
 
-> `int` `getIntFromString(String);`  
+> `String` `getStringFromFormattedText(IFormattedText);`  
 
 Features and description.  
 
-    val a = MTUtils.getIntFromString("6") as int;  
-    var b as int;
-    b = MTUtils.getIntFromString("-3");
-
-
-`String getStringFromFloat(float);`  
-`String getStringFromFormattedText(IFormattedText text);`  
-
+    val a = MTUtils.getStringFromFormattedText(format.green("Something")) as IFormattedText;  
+    var b as IFormattedText;
+    b = MTUtils.getStringFromFormattedText(format.red("Nothing"));
 
 --
+
+> `String` `getStringFromFormattedString(IMCFormattedString);`  
+
+Features and description.  
+
+    val a = MTUtils.getStringFromFormattedString(format.green("Something")) as IMCFormattedString;  
+    var b as IMCFormattedString;
+    b = MTUtils.getStringFromFormattedString(format.red("Nothing"));
+
+---
 
 #### Utilities
 
---
+---
 
 #### Working with NBT
 
---
+---
 
 #### Saving Custom Data
