@@ -11,5 +11,5 @@
   - [[Working with NBT|https://github.com/LionZXY/MTUtils/wiki/Scripts#working-with-nbt]]
   - Saving Custom Data
 
-###### MTUtilsGT
+###### Mod Support
 - [[GregTech 6|https://github.com/LionZXY/MTUtils/GregTech 6]]
