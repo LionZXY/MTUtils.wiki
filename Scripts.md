@@ -1,7 +1,8 @@
 ##### Imports
-`import mods.MTUtils;`  
-`import mods.MTUtilsWrite;`  
-`import mods.MTUtilsRead;`  
+В моде содержатся следующие классы, доступные для импорта:
+`import mods.MTUtils;` - Основной класс мода.  
+`import mods.MTUtils.NBT;` - Класс работы с NBT  
+
 ##### Data Type Conversion
 
 ##### Utilities
