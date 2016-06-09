@@ -3,4 +3,4 @@ Choose your enemy:
   
 | ![Scripts](https://raw.githubusercontent.com/LionZXY/MTUtils/master/wiki/images/transparent_230x150.png) | ![Blocks](https://raw.githubusercontent.com/LionZXY/MTUtils/master/wiki/images/transparent_230x150.png) | ![GregTech 6](https://raw.githubusercontent.com/LionZXY/MTUtils/master/wiki/images/transparent_230x150.png) |
 | :-: | :-: | :-: |
-| Scripts | Working with Blocks | GregTech 6 Support |
+| Additions for Scripting | Working with Blocks | GregTech 6 Tweaker |
