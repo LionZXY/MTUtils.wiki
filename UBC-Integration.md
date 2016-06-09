@@ -1,0 +1,1 @@
+![UBC camouflage configuration](https://raw.githubusercontent.com/LionZXY/MTUtils/master/wiki/images/ubc%20config.png)
