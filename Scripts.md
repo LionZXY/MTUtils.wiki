@@ -77,9 +77,9 @@ b = MTUtils.getStringFromFormattedText(format.red("Nothing"));
 Features and description.  
 
 ```java
-val a = MTUtils.getStringFromFormattedString(format.green("Something")) as IMCFormattedString;  
+val a = MTUtils.getStringFromFormattedString("Something") as IMCFormattedString;  
 var b as IMCFormattedString;
-b = MTUtils.getStringFromFormattedString(format.red("Nothing"));
+b = MTUtils.getStringFromFormattedString("Nothing");
 ```
 
 ---
