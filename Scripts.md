@@ -1,12 +1,15 @@
-##### Imports
-В моде содержатся следующие классы, доступные для импорта:  
+#### Imports
+Мод содержит следующие классы, доступные для импорта:  
+  
 `import mods.MTUtils;` - Основной класс мода.  
-`import mods.MTUtils.NBT;` - Класс работы с NBT  
+`import mods.MTUtils.NBT;` - Класс работы с NBT.  
 
-##### Data Type Conversion
+--
 
-##### Utilities
+#### Data Type Conversion
 
-##### Working with NBT
+#### Utilities
 
-##### Saving Custom Data
+#### Working with NBT
+
+#### Saving Custom Data
