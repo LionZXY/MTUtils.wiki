@@ -12,4 +12,4 @@
   - Saving Custom Data
 
 ###### Mod Support
-- [[GregTech 6|https://github.com/LionZXY/MTUtils/GregTech 6]]
+- [[GregTech 6|https://github.com/LionZXY/MTUtils/wiki/GregTech 6]]
