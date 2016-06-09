@@ -1,1 +1,2 @@
-Welcome to the MTUtils wiki!
+| ![Scripts](https://raw.githubusercontent.com/LionZXY/MTUtils/master/wiki/images/transparent_300x150.png) | ![Blocks](https://raw.githubusercontent.com/LionZXY/MTUtils/master/wiki/images/transparent_300x150.png) |
+| ---------------------- | ---------------------- |
