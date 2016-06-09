@@ -6,7 +6,7 @@
   - [[UBC Integration|https://github.com/LionZXY/MTUtils/wiki/UBC Integration]]
 + [[Scripts|https://github.com/LionZXY/MTUtils/wiki/Scripts]]
   - [[Imports|https://github.com/LionZXY/MTUtils/wiki/Scripts#Imports]]
-  - [[Data types conversion|https://github.com/LionZXY/MTUtils/wiki/Scripts#data-types-conversion]]
+  - [[Data Type Conversion|https://github.com/LionZXY/MTUtils/wiki/Scripts#data-type-conversion]]
   - [[Utilities|https://github.com/LionZXY/MTUtils/wiki/Scripts#utilities]]
   - [[Working with NBT|https://github.com/LionZXY/MTUtils/wiki/Scripts#working-with-nbt]]
   - Saving custom data
