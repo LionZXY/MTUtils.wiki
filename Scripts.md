@@ -53,7 +53,7 @@ Features and description.
 <minecraft:log:*>.addTooltip(Utils.getStringFromInt(300) + " Ticks - Burn Time");
 <minecraft:log:*>.addTooltip(Utils.getStringFromInt(300));
 
-<minecraft:dirt>.addTooltip(Utils.getStringFromInt(-4.8)); // Returns integer part: "-4".
+val str = Utils.getStringFromInt(-4.8) as String; // Returns integer part: "-4".
 ```
 
 --
