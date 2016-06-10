@@ -89,7 +89,7 @@ Features and description. Reasons to use:
 // Invalid example: String arrays is just broken. No matter, why.
 val Tooltips = ["JUST", "DONT", "EVEN", "TRY", "USE", "STRING", "ARRAYS"] as String[];
 
-// NBT-tag works with String
+// Example: NBT-tag works with String, we have array of strings in IFormattedText type.
 import minetweaker.formatting.IFormattedText;
 
 val Tooltips = ["DIAMONDS", "FEELS", "MUCH", "BETTER"] as IFormattedText[];
