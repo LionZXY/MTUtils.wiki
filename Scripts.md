@@ -41,15 +41,15 @@ b = MTUtils.getFloatFromString("2.4");
 Features and description.  
 
 ```java
-// Both of these examples are valid, if String goes first
+// Both of these examples are valid, if String goes first.
 <minecraft:log:*>.addTooltip("Burn Time: " + Utils.getStringFromInt(300));
 <minecraft:log:*>.addTooltip("Burn Time: " + 300);
 
-// But, if you use int in tooltips like that, you got errors
+// But, if you use int in tooltips like that, you got errors.
 <minecraft:log:*>.addTooltip(300 + " Ticks - Burn Time");
 <minecraft:log:*>.addTooltip(300);
 
-// Valid examples
+// Valid examples:
 <minecraft:log:*>.addTooltip(Utils.getStringFromInt(300) + " Ticks - Burn Time");
 <minecraft:log:*>.addTooltip(Utils.getStringFromInt(300));
 
