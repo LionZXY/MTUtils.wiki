@@ -16,7 +16,7 @@
 - [float to String](#float-to-string)  
 - [IFormattedText to String](#iformattedtext-to-string)  
   
-Let's see some examples...
+Let's see some examples.
 
 --
 #### String to Int
