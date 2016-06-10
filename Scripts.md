@@ -30,7 +30,7 @@ Features and description.
 ОТСУТСТВУЮТ, НАХРЕН.
 
 // Invalid examples
-ВЫШЕ КРЫШИ.
+*
 ```
 --
 
