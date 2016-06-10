@@ -52,6 +52,8 @@ Features and description.
 // Valid examples
 <minecraft:log:*>.addTooltip(Utils.getStringFromInt(300) + " Ticks - Burn Time");
 <minecraft:log:*>.addTooltip(Utils.getStringFromInt(300));
+
+<minecraft:dirt>.addTooltip(Utils.getStringFromInt(-4.8)); // Also possible. Returns "-4"
 ```
 
 --
