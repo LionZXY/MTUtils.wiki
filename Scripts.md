@@ -80,7 +80,7 @@ Features and description. Reasons to use:
 // Invalid example: init of String arrays is just broken.
 val Tooltips = ["JUST", "DONT", "EVEN", "TRY", "USE", "STRING", "ARRAYS"] as String[];
 
-// Most common function usage
+// NBT-tag needs String, not IFormattedText
 import minetweaker.formatting.IFormattedText;
 
 val Tooltips = ["DIAMONDS", "FEELS", "MUCH", "BETTER"] as IFormattedText[];
