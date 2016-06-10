@@ -86,7 +86,7 @@ b = Utils.getStringFromFloat(2.4);
 Features and description. Reasons to use:  
 
 ```java
-// Invalid example: init of String arrays is just broken.
+// Invalid example: String arrays is just broken. No matter, why.
 val Tooltips = ["JUST", "DONT", "EVEN", "TRY", "USE", "STRING", "ARRAYS"] as String[];
 
 // NBT-tag works with String
