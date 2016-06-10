@@ -1,4 +1,4 @@
-#### Imports
+### Imports
 Мод содержит следующие классы, доступные для импорта:  
   
 `import mods.MTUtils.Utils;`  
@@ -8,10 +8,10 @@
 
 ---
 
-#### Data Type Conversion
+### Data Type Conversion
 Бла-бла, в zenscript все плохо, большинство ошибок идет от неверного преобразования типов данных. Вот вам преобразовалки типов данных.  
   
-- int to String  
+- [int to String](#int-to-string)  
 - float to String  
 - String to int  
 - String to float  
@@ -45,7 +45,7 @@ b = MTUtils.getFloatFromString("2.4");
 ````
 
 --
-
+#### Int to String
 > `String` `getStringFromInt(int);`  
 
 Features and description. Most common use - tooltips:  
