@@ -21,7 +21,7 @@
 Let's see some examples. (ну и фразочка) 
 
 --
-#### String to Int
+#### String to int
 > `int` `getIntFromString(String)`  
 
 Features and description.  
@@ -46,7 +46,7 @@ b = Utils.getFloatFromString("2.4");
 ````
 
 --
-#### Int to String
+#### int to String
 > `String` `getStringFromInt(int);`  
 
 Features and description. Most common use - tooltips:  
@@ -68,7 +68,7 @@ val str = Utils.getStringFromInt(-4.8) as String; // Returns integer part: "-4".
 ```
 
 --
-#### Float to String
+#### float to String
 > `String` `getStringFromFloat(float);`  
 
 Features and description.  
