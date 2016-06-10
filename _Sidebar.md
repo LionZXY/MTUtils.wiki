@@ -9,7 +9,9 @@
   - [Data Type Conversion](https://github.com/LionZXY/MTUtils/wiki/Scripts#data-type-conversion)
   - [Utilities](https://github.com/LionZXY/MTUtils/wiki/Scripts#utilities)
   - [Working with NBT](https://github.com/LionZXY/MTUtils/wiki/Scripts#working-with-nbt)
-  - Saving Custom Data
+  + Saving Custom Data
+    - World Data
+    - Global Data
 
 ###### Mod Support
 - [GregTech 6](https://github.com/LionZXY/MTUtils/wiki/GregTech 6)
