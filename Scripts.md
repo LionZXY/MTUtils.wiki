@@ -19,7 +19,7 @@
 Let's see some examples!
 
 --
-##### String to Int
+#### String to Int
 > `int` `getIntFromString(String)`  
 
 Features and description.  
@@ -32,7 +32,7 @@ Features and description.
 *
 ```
 --
-
+#### String to float
 > `float` `getFloatFromString(String);`  
 
 Features and description.  
@@ -66,7 +66,7 @@ val str = Utils.getStringFromInt(-4.8) as String; // Returns integer part: "-4".
 ```
 
 --
-
+#### Float to String
 > `String` `getStringFromFloat(float);`  
 
 Features and description.  
@@ -78,7 +78,7 @@ b = MTUtils.getStringFromFloat(2.4);
 ```
 
 --
-
+#### IFormattedText to String
 > `String` `getStringFromFormattedText(IFormattedText);`  
 
 Features and description. Reasons to use:  
@@ -107,7 +107,7 @@ recipes.addShapeless(
 ```
 
 --
-
+#### IMCFormattedString to String
 > `String` `getStringFromFormattedString(IMCFormattedString);`  
 
 Features and description.  
