@@ -41,9 +41,17 @@ b = MTUtils.getFloatFromString("2.4");
 Features and description.  
 
 ```java
-val a = MTUtils.getStringFromInt(6) as String;  
-var b as String;
-b = MTUtils.getStringFromInt(-3);
+// Both of these examples valid, если первым типом данных идет String
+<minecraft:log:*>.addTooltip("Burn Time: " + Utils.getStringFromInt(300));
+<minecraft:log:*>.addTooltip("Burn Time: " + 300);
+
+// But, if you use them like that, you got errors
+<minecraft:log:*>.addTooltip(300 + " Ticks - Burn Time");
+<minecraft:log:*>.addTooltip(4);
+
+// Valid examples
+<minecraft:log:*>.addTooltip(Utils.getStringFromInt(300) + " Ticks - Burn Time");
+<minecraft:log:*>.addTooltip(Utils.getStringFromInt(300));
 ```
 
 --
