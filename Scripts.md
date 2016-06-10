@@ -119,15 +119,3 @@ val a = MTUtils.getStringFromFormattedString("Something") as IMCFormattedString;
 var b as IMCFormattedString;
 b = MTUtils.getStringFromFormattedString("Nothing");
 ```
-
----
-
-#### Utilities
-
----
-
-#### Working with NBT
-
----
-
-#### Saving Custom Data
