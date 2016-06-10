@@ -49,7 +49,7 @@ b = Utils.getFloatFromString("2.4");
 #### int to String
 > `String` `getStringFromInt(int);`  
 
-Features and description. Most common use - tooltips:  
+Features and description. Most common use - nbt & tooltips:  
 
 ```java
 // Both of these examples are valid, if String goes first.
