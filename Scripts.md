@@ -40,7 +40,7 @@ b = MTUtils.getFloatFromString("2.4");
 
 > `String` `getStringFromInt(int);`  
 
-Features and description.  
+Features and description. Most common use - tooltips:  
 
 ```java
 // Both of these examples are valid, if String goes first.
