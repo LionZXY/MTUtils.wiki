@@ -19,7 +19,7 @@
 Let's see some examples!
 
 --
-####String to Int
+##### String to Int
 > `int` `getIntFromString(String)`  
 
 Features and description.  
