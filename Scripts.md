@@ -45,7 +45,7 @@ Features and description.
 <minecraft:log:*>.addTooltip("Burn Time: " + Utils.getStringFromInt(300));
 <minecraft:log:*>.addTooltip("Burn Time: " + 300);
 
-// But, if you use them like that, you got errors
+// But, if you use int in tooltips like that, you got errors
 <minecraft:log:*>.addTooltip(300 + " Ticks - Burn Time");
 <minecraft:log:*>.addTooltip(300);
 
