@@ -40,9 +40,9 @@ Features and description.
 Features and description.  
 
 ```java
-val a = MTUtils.getFloatFromString("4.2") as float;
+val a = Utils.getFloatFromString("4.2") as float;
 var b as float;
-b = MTUtils.getFloatFromString("2.4");
+b = Utils.getFloatFromString("2.4");
 ````
 
 --
@@ -74,9 +74,9 @@ val str = Utils.getStringFromInt(-4.8) as String; // Returns integer part: "-4".
 Features and description.  
 
 ```java
-val a = MTUtils.getStringFromFloat(4.2) as String;
+val a = Utils.getStringFromFloat(4.2) as String;
 var b as String;
-b = MTUtils.getStringFromFloat(2.4);
+b = Utils.getStringFromFloat(2.4);
 ```
 
 --
@@ -115,9 +115,9 @@ recipes.addShapeless(
 Features and description.  
 
 ```java
-val a = MTUtils.getStringFromFormattedString("Something") as IMCFormattedString;  
+val a = Utils.getStringFromFormattedString("Something") as IMCFormattedString;  
 var b as IMCFormattedString;
-b = MTUtils.getStringFromFormattedString("Nothing");
+b = Utils.getStringFromFormattedString("Nothing");
 ```
 
 --
