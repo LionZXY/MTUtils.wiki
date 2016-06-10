@@ -11,8 +11,13 @@
 #### Data Type Conversion
 Бла-бла, в zenscript все плохо, большинство ошибок идет от неверного преобразования типов данных. Вот вам преобразовалки типов данных.  
   
-int to String  
-int to String  
+- int to String  
+- float to String  
+- String to int  
+- String to float  
+- IFormattedText to String  
+  
+Let's see some examples!
 
 --
 
