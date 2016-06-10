@@ -5,10 +5,10 @@
   - [Block Drops](https://github.com/LionZXY/MTUtils/wiki/Block Drops)
   - [UBC Integration](https://github.com/LionZXY/MTUtils/wiki/UBC Integration)
 + [Scripts](https://github.com/LionZXY/MTUtils/wiki/Scripts)
-  - [Imports](https://github.com/LionZXY/MTUtils/wiki/Scripts#imports)
+  - [Imports](https://github.com/LionZXY/MTUtils/wiki/Scripts)
   - [Data Type Conversion](https://github.com/LionZXY/MTUtils/wiki/Scripts#data-type-conversion)
-  - [Utilities](https://github.com/LionZXY/MTUtils/wiki/Scripts#utilities)
-  - [Working with NBT](https://github.com/LionZXY/MTUtils/wiki/Scripts#working-with-nbt)
+  - [Utilities](https://github.com/LionZXY/MTUtils/wiki/Utilities)
+  - [Working with NBT](https://github.com/LionZXY/MTUtils/wiki/Working with NBT)
   + Saving Custom Data
     - World Data
     - Global Data
