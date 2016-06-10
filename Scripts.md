@@ -41,7 +41,7 @@ b = MTUtils.getFloatFromString("2.4");
 Features and description.  
 
 ```java
-// Both of these examples are valid, если первым типом данных идет String
+// Both of these examples are valid, if String goes first
 <minecraft:log:*>.addTooltip("Burn Time: " + Utils.getStringFromInt(300));
 <minecraft:log:*>.addTooltip("Burn Time: " + 300);
 
