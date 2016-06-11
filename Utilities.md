@@ -14,8 +14,8 @@
   
 [WIP]  
 - getItemStackID
-- getIngredientID
 - getOreDictEntryID
+- getIngredientID
 
 --
 #### Commands execution
