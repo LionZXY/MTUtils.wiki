@@ -1,11 +1,9 @@
 Бла-бла, для различных ситуаций могут понадобиться различные функции. Хз, что тут написать, но вот вам список:  
   
-- [Commands execution](#commands-execution)
+- [Commands execution](#commands-execution) 
 
-
-
-- [addMultilineTooltip](#multiline-tooltips)
-- [addMultilineShiftTooltip](#multiline-tooltips)
+- [addMultilineTooltip](#multiline-tooltips) 
+- [addMultilineShiftTooltip](#multiline-tooltips) 
 
 --
 #### Commands execution
