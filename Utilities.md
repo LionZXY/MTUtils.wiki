@@ -12,11 +12,8 @@
 - getItemStackFromString
 - getIngredientFromString
 - getIOreDictEntryFromString
-  
-[WIP]  
 - getItemStackID
 - getOreDictEntryID
-- getIngredientID
 
 --
 #### Commands execution
