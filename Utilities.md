@@ -4,7 +4,7 @@
 
 --
 #### Commands execution
-> `void` `getIntFromString(String cmd)`  
+> `void` `executeCommand(String cmd)`  
 > `void` `executeCommand(IFormattedText cmd)`  
 
 Features and description.  
