@@ -7,6 +7,7 @@
 - concatString
 - eqString
 - eqItemStack
+- isNull
 - getCrossMatch
 - getItemStackFromString
 - getIngredientFromString
