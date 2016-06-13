@@ -50,17 +50,15 @@ Features and description.
 > `IFormattedText` `concat(IFormattedText ... strs)`  
 > `IFormattedText[]` `split(IFormattedText str, String separator)`  
   
-> TODO:  
+> [TODO]  
 > `String` `strLeft(String str, int length)`  
 > `String` `strRight(String str, int length)`  
 > `String` `strMid(String str, int start, @Optional int length)`  
->
-> `String` `Length(String str)` // еще и длину массивов пускай выдает  
 > `String` `strReplace(String str, String find, String replace)`  
 > `int` `strFind(String str, String substr, int start)`  
 > 
-> `UCase() / LCase()`  
-> 
+> `String` `UCase(String str)`  
+> `String` `LCase(String str)`  
 
 Features and description.  
 
