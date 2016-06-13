@@ -22,8 +22,8 @@ Let's see some examples. (ну и фразочка)
 
 --
 #### String to int
-> `int` `getIntFromString(String)`
-> `int` `stringToInt(String)`
+> `int` `getIntFromString(String)`  
+> `int` `stringToInt(String)`  
 
 Features and description.  
 
@@ -36,8 +36,8 @@ Features and description.
 ```
 --
 #### String to float
-> `float` `getFloatFromString(String);`
-> `float` `stringToFloat(String);`
+> `float` `getFloatFromString(String);`  
+> `float` `stringToFloat(String);`  
 
 Features and description.  
 
@@ -49,8 +49,8 @@ b = Utils.getFloatFromString("2.4");
 
 --
 #### int to String
-> `String` `getStringFromInt(int);`
-> `String` `intToString(int);`
+> `String` `getStringFromInt(int);`  
+> `String` `intToString(int);`  
 
 Features and description. Most common use - nbt & tooltips:  
 
@@ -72,8 +72,8 @@ val str = Utils.getStringFromInt(-4.8) as String; // Returns integer part: "-4".
 
 --
 #### float to String
-> `String` `getStringFromFloat(float);`
-> `String` `floatToString(float);`
+> `String` `getStringFromFloat(float);`  
+> `String` `floatToString(float);`  
 
 Features and description.  
 
@@ -85,8 +85,8 @@ b = Utils.getStringFromFloat(2.4);
 
 --
 #### IFormattedText to String
-> `String` `getStringFromFormattedText(IFormattedText);`
-> `String` `formattedTextToString(IFormattedText);`
+> `String` `getStringFromFormattedText(IFormattedText);`  
+> `String` `formattedTextToString(IFormattedText);`  
 
 Features and description. Reasons to use:  
 
@@ -115,8 +115,8 @@ recipes.addShapeless(
 
 --
 #### IMCFormattedString to String
-> `String` `getStringFromFormattedString(IMCFormattedString);`
-> `String` `IMCFormattedStringToString(IMCFormattedString);`
+> `String` `getStringFromFormattedString(IMCFormattedString);`  
+> `String` `IMCFormattedStringToString(IMCFormattedString);`  
 
 Features and description.  
 
