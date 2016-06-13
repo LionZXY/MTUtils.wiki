@@ -40,9 +40,11 @@ Features and description.
 ```
 --
 
-#### Commands execution
-> `void` `executeCommand(String cmd)`  
-> `void` `executeCommand(IFormattedText cmd)`  
+#### Multiline Tooltips
+> `void` `addMultilineTooltip(IItemStack, String tooltip, @Optional String separator)`  
+> `void` `addMultilineTooltip(IItemStack, IFormattedText tooltip, @Optional String separator)`  
+> `void` `addMultilineShiftTooltip(IItemStack, String tooltip , @Optional String separator)`  
+> `void` `addMultilineShiftTooltip(IItemStack, IFormattedText tooltip, @Optional String separator)`  
 
 Features and description.  
 
