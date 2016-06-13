@@ -53,7 +53,7 @@ Features and description.
 > TODO:  
 > `String` `strLength(String str)`  
 > `String` `strLeft(String str, int length)`  
-> `String` `strMid(String str, int start, @Optional int length)`
+> `String` `strMid(String str, int start, @Optional int length)`  
 > `String` `strRight(String str, int length)`  
 > `int` `strFind(String str, String substr, int start)`  
 
