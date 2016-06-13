@@ -49,6 +49,8 @@ Features and description.
 >
 > `IFormattedText` `concat(IFormattedText ... strs)`  
 > `IFormattedText[]` `split(IFormattedText str, String separator)`  
+>
+> `boolean` `eqString(String ... strs)`  
   
 > [TODO]  
 > `String` `strLeft(String str, int length)`  
