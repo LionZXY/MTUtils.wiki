@@ -51,11 +51,11 @@ Features and description.
 > `IFormattedText[]` `split(IFormattedText str, String separator)`  
   
 > TODO:  
-> `String` `strLength(String)`  
-> `String` `strLeft()`  
-> `String` `strMid()`
-> `String` `strRight()`  
-> `int` `strFind()`  
+> `String` `strLength(String str)`  
+> `String` `strLeft(String str, int length)`  
+> `String` `strMid(String str, int start, @Optional int length)`
+> `String` `strRight(String str, int length)`  
+> `int` `strFind(String str, String substr, int start)`  
 
 Features and description.  
 
