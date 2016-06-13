@@ -3,8 +3,8 @@
 - [Commands execution](#commands-execution)
 - [addMultilineTooltip](#multiline-tooltips)
 - [addMultilineShiftTooltip](#multiline-tooltips)
-- splitString
-- concat
+- [splitString](#string-operations)
+- [concat](#string-operations)
 - eqString
 - eqItemStack
 - isNull
@@ -43,18 +43,8 @@ Features and description.
 ```
 --
 
-#### String splitting
+#### String operations
 > `String[]` `splitString(String str, String separator)`  
-
-Features and description.  
-
-```java
-// Usage example
-*
-```
---
-
-#### String concatenation
 > `String` `concat(String ... strs)`  
 > `IFormattedText` `concat(IFormattedText ... strs)`  
 
