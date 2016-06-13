@@ -24,7 +24,7 @@ Let's see some examples. (ну и фразочка)
 --
 #### String to int
 > `int` `getIntFromString(String)`  
-> `int` `stringToInt(String)`  
+> `int` `StringToInt(String)`  
 
 Features and description.  
 
@@ -38,7 +38,7 @@ Features and description.
 --
 #### String to float
 > `float` `getFloatFromString(String);`  
-> `float` `stringToFloat(String);`  
+> `float` `StringToFloat(String);`  
 
 Features and description.  
 
@@ -87,7 +87,7 @@ b = Utils.getStringFromFloat(2.4);
 --
 #### IFormattedText to String
 > `String` `getStringFromFormattedText(IFormattedText);`  
-> `String` `formattedTextToString(IFormattedText);`  
+> `String` `IFormattedTextToString(IFormattedText);`  
 
 Features and description. Reasons to use:  
 
