@@ -35,7 +35,7 @@ Features and description.
 > `void` `addMultilineShiftTooltip(IItemStack, String, @Optional String separator)`  
 > `void` `addMultilineShiftTooltip(IItemStack, IFormattedText, @Optional String separator)`  
 
-Features and description.  
+Note: В IFormattedText теряется любое форматирование, заданное не через юникод.   
 
 ```java
 // Usage example
