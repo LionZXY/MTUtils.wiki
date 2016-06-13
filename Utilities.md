@@ -43,7 +43,7 @@ Features and description.
 ```
 --
 
-#### Strings splitting
+#### String Splitting
 > `String[]` `splitString(String str, String separator)`  
 
 Features and description.  
@@ -54,7 +54,7 @@ Features and description.
 ```
 --
 
-#### Strings concatenation
+#### String Concatenation
 > `String` `concat(String ... strs)`  
 > `IFormattedText` `concat(IFormattedText ... strs)`  
 
@@ -66,7 +66,7 @@ Features and description.
 ```
 --
 
-#### Commands execution
+#### Commands Execution
 > `void` `executeCommand(String cmd)`  
 > `void` `executeCommand(IFormattedText cmd)`  
 
