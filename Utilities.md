@@ -55,8 +55,12 @@ Features and description.
 > `String` `strRight(String str, int length)`  
 > `String` `strMid(String str, int start, @Optional int length)`  
 >
-> `String` `strLength(String str)`  
+> `String` `Length(String str)` // еще и длину массивов пускай выдает  
+> `String` `strReplace(String str, String find, String replace)`  
 > `int` `strFind(String str, String substr, int start)`  
+> 
+> `UCase() / LCase()`  
+> 
 
 Features and description.  
 
