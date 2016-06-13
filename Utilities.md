@@ -30,10 +30,10 @@ Features and description.
 --
 
 #### Multiline Tooltips
-> `void` `addMultilineTooltip(IItemStack, String tooltip, @Optional String separator)`  
-> `void` `addMultilineTooltip(IItemStack, IFormattedText tooltip, @Optional String separator)`  
-> `void` `addMultilineShiftTooltip(IItemStack, String tooltip , @Optional String separator)`  
-> `void` `addMultilineShiftTooltip(IItemStack, IFormattedText tooltip, @Optional String separator)`  
+> `void` `addMultilineTooltip(IItemStack, String, @Optional String separator)`  
+> `void` `addMultilineTooltip(IItemStack, IFormattedText, @Optional String separator)`  
+> `void` `addMultilineShiftTooltip(IItemStack, String, @Optional String separator)`  
+> `void` `addMultilineShiftTooltip(IItemStack, IFormattedText, @Optional String separator)`  
 
 Features and description.  
 
