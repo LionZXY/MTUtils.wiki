@@ -4,7 +4,7 @@
 - [addMultilineTooltip](#multiline-tooltips)
 - [addMultilineShiftTooltip](#multiline-tooltips)
 - splitString
-- concatString
+- concat
 - eqString
 - eqItemStack
 - isNull
@@ -15,17 +15,6 @@
 - getItemStackID
 - getOreDictEntryID
 
---
-#### Commands execution
-> `void` `executeCommand(String cmd)`  
-> `void` `executeCommand(IFormattedText cmd)`  
-
-Features and description.  
-
-```java
-// Usage example
-*
-```
 --
 
 #### Commands execution
@@ -54,9 +43,8 @@ Features and description.
 ```
 --
 
-#### Commands execution
-> `void` `executeCommand(String cmd)`  
-> `void` `executeCommand(IFormattedText cmd)`  
+#### Strings splitting
+> `String[]` `splitString(String str, String separator)`  
 
 Features and description.  
 
@@ -66,9 +54,9 @@ Features and description.
 ```
 --
 
-#### Commands execution
-> `void` `executeCommand(String cmd)`  
-> `void` `executeCommand(IFormattedText cmd)`  
+#### Strings concatenation
+> `String` `concat(String ... strs)`  
+> `IFormattedText` `concat(IFormattedText ... strs)`  
 
 Features and description.  
 
