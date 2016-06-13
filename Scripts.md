@@ -17,6 +17,7 @@
 - [int to String](#int-to-string)  
 - [float to String](#float-to-string)  
 - [IFormattedText to String](#iformattedtext-to-string)  
+- [IMCFormattedString to String](#imcformattedstring-to-string)  
   
 Let's see some examples. (ну и фразочка) 
 
