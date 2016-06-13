@@ -44,9 +44,11 @@ Features and description.
 --
 
 #### String operations
-> `String[]` `splitString(String str, String separator)`  
 > `String` `concat(String ... strs)`  
+> `String[]` `split(String str, String separator)`  
+>
 > `IFormattedText` `concat(IFormattedText ... strs)`  
+> `IFormattedText[]` `split(IFormattedText str, String separator)`  
 
 Features and description.  
 
