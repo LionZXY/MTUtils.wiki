@@ -29,7 +29,7 @@ Features and description.
 ```
 --
 
-#### Multiline Tooltips
+#### Multiline tooltips
 > `void` `addMultilineTooltip(IItemStack, String, @Optional String separator)`  
 > `void` `addMultilineTooltip(IItemStack, IFormattedText, @Optional String separator)`  
 > `void` `addMultilineShiftTooltip(IItemStack, String, @Optional String separator)`  
@@ -43,7 +43,7 @@ Features and description.
 ```
 --
 
-#### String Splitting
+#### String splitting
 > `String[]` `splitString(String str, String separator)`  
 
 Features and description.  
@@ -54,7 +54,7 @@ Features and description.
 ```
 --
 
-#### String Concatenation
+#### String concatenation
 > `String` `concat(String ... strs)`  
 > `IFormattedText` `concat(IFormattedText ... strs)`  
 
@@ -66,7 +66,7 @@ Features and description.
 ```
 --
 
-#### Commands Execution
+#### Commands execution
 > `void` `executeCommand(String cmd)`  
 > `void` `executeCommand(IFormattedText cmd)`  
 
