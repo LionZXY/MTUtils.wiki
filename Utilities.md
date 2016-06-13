@@ -49,8 +49,8 @@ Features and description.
 >
 > `IFormattedText` `concat(IFormattedText ... strs)`  
 > `IFormattedText[]` `split(IFormattedText str, String separator)`  
->
-> [WIP]  
+  
+> TODO:  
 > `String` `strLength(String)`  
 > `String` `strLeft()`  
 > `String` `strMid()`
