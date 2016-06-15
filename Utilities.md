@@ -57,6 +57,7 @@ Note: В IFormattedText теряется любое форматирование
 > `String` `strReplace(String str, String find, String replace)`  
 > `int` `strFind(String str, String substr, int start)`  
 > 
+> `String` `Trim(String str)`
 > `String` `UCase(String str)`  
 > `String` `LCase(String str)`  
 
