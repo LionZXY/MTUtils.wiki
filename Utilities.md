@@ -15,6 +15,11 @@
 - getItemStackID
 - getOreDictEntryID
 
+[random ideas]
+mods.MTUtils.Time
+- get(dim as int) // майновское время
+- getMoonPhase()
+
 --
 
 #### Commands execution
