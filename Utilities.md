@@ -18,7 +18,7 @@
 [random ideas]
 mods.MTUtils.Time  
 - get(dim as int) // майновское время
-- getMoonPhase()
+- getMoonPhase()  
 mods.MTUtils.XP  
 
 #### Commands execution
