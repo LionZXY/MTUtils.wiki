@@ -15,11 +15,18 @@
 - getItemStackID
 - getOreDictEntryID
 
-[random ideas]
+[random ideas]  
 mods.MTUtils.Time  
 - get(dim as int) // майновское время
 - getMoonPhase()  
+
 mods.MTUtils.XP  
+- getLvl(player)
+- setLvl(player, lvl)
+- setLvlMb(player, mb)
+- drain(player)
+- mbToLvl(mb)
+- lvlToMb(lvl)
 
 #### Commands execution
 > `void` `executeCommand(String cmd)`  
