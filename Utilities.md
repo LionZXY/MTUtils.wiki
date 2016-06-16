@@ -16,11 +16,10 @@
 - getOreDictEntryID
 
 [random ideas]
-mods.MTUtils.Time
+mods.MTUtils.Time  
 - get(dim as int) // майновское время
 - getMoonPhase()
-
---
+mods.MTUtils.XP  
 
 #### Commands execution
 > `void` `executeCommand(String cmd)`  
