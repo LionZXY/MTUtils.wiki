@@ -47,6 +47,7 @@ Features and description.
 > `void` `addMultilineShiftTooltip(IItemStack, IFormattedText, @Optional String separator)`  
 
 Note: В IFormattedText теряется любое форматирование, заданное не через юникод.   
+Разделителем по умолчанию является управляющий символ переноса строки - '\n'.  
 
 ```java
 // Usage example
