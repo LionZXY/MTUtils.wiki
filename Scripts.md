@@ -23,41 +23,38 @@ Let's see some examples. (ну и фразочка)
 
 --
 #### String to int
-> `int` `getIntFromString(String)`  
 > `int` `StringToInt(String)`  
+> `int` `StringToInt(IFormattedText)`  
+> `int` `FormattedTextToInt(IFormattedText)`  
 
 Features and description.  
 
 ```java
 // Valid examples
-ОТСУТСТВУЮТ, НАХРЕН.
-
-// Invalid examples
 *
 ```
 --
 #### String to float
-> `float` `getFloatFromString(String)`  
 > `float` `StringToFloat(String)`  
+> `float` `FormattedTextToFloat(String)`  
 
 Features and description.  
 
 ```java
-val a = Utils.getFloatFromString("4.2") as float;
+val a = Utils.StringToFloat("4.2") as float;
 var b as float;
-b = Utils.getFloatFromString("2.4");
+b = Utils.StringToFloat("2.4");
 ````
 
 --
 #### int to String
-> `String` `getStringFromInt(int)`  
 > `String` `intToString(int)`  
 
 Features and description. Most common use - nbt & tooltips:  
 
 ```java
 // Both of these examples are valid, if String goes first.
-<minecraft:log:*>.addTooltip("Burn Time: " + Utils.getStringFromInt(300));
+<minecraft:log:*>.addTooltip("Burn Time: " + Utils.intToString(300));
 <minecraft:log:*>.addTooltip("Burn Time: " + 300);
 
 // But, if you use int in tooltips like that, you got errors.
@@ -65,29 +62,27 @@ Features and description. Most common use - nbt & tooltips:
 <minecraft:log:*>.addTooltip(300);
 
 // Valid examples:
-<minecraft:log:*>.addTooltip(Utils.getStringFromInt(300) + " Ticks - Burn Time");
-<minecraft:log:*>.addTooltip(Utils.getStringFromInt(300));
+<minecraft:log:*>.addTooltip(Utils.intToString(300) + " Ticks - Burn Time");
+<minecraft:log:*>.addTooltip(Utils.intToString(300));
 
-val str = Utils.getStringFromInt(-4.8) as String; // Returns integer part: "-4".
+val str = Utils.intToString(-4.8) as String; // Returns integer part: "-4".
 ```
 
 --
 #### float to String
-> `String` `getStringFromFloat(float)`  
 > `String` `floatToString(float)`  
 
 Features and description.  
 
 ```java
-val a = Utils.getStringFromFloat(4.2) as String;
+val a = Utils.floatToString(4.2) as String;
 var b as String;
-b = Utils.getStringFromFloat(2.4);
+b = Utils.floatToString(2.4);
 ```
 
 --
 #### IFormattedText to String
-> `String` `getStringFromFormattedText(IFormattedText)`  
-> `String` `IFormattedTextToString(IFormattedText)`  
+> `String` `FormattedTextToString(IFormattedText)`  
 
 Features and description. Reasons to use:  
 
@@ -103,11 +98,11 @@ val Tooltips = ["DIAMONDS", "FEELS", "MUCH", "BETTER"] as IFormattedText[];
 recipes.addShapeless(
     <minecraft:diamond>.withTag({
         display: {
-            Name: Utils.getStringFromFormattedText(Tooltips[0]),
+            Name: Utils.FormattedTextToString(Tooltips[0]),
             Lore: [
-                "\u00A7f\u00A7o" + Utils.getStringFromFormattedText(Tooltips[1]),
-                "\u00A7f\u00A7o" + Utils.getStringFromFormattedText(Tooltips[2]),
-                "\u00A7f\u00A7o" + Utils.getStringFromFormattedText(Tooltips[3])
+                "\u00A7f\u00A7o" + Utils.FormattedTextToString(Tooltips[1]),
+                "\u00A7f\u00A7o" + Utils.FormattedTextToString(Tooltips[2]),
+                "\u00A7f\u00A7o" + Utils.FormattedTextToString(Tooltips[3])
             ]
         }
     }), [<minecraft:dirt>]
@@ -116,15 +111,14 @@ recipes.addShapeless(
 
 --
 #### IMCFormattedString to String
-> `String` `getStringFromFormattedString(IMCFormattedString)`  
-> `String` `IMCFormattedStringToString(IMCFormattedString)`  
+> `String` `FormattedStringToString(IMCFormattedString)`  
 
 Features and description.  
 
 ```java
-val a = Utils.getStringFromFormattedString("Something") as IMCFormattedString;  
+val a = Utils.FormattedStringToString("Something") as IMCFormattedString;  
 var b as IMCFormattedString;
-b = Utils.getStringFromFormattedString("Nothing");
+b = Utils.FormattedStringToString("Nothing");
 ```
 
 --
