@@ -29,8 +29,8 @@ mods.MTUtils.XP
 - lvlToMb(lvl)
 
 #### Commands execution
-> `void` `executeCommand(String cmd)`  
-> `void` `executeCommand(IFormattedText cmd)`  
+> `void` `executeCommand(String cmd, @Optional int delay)`  
+> `void` `executeCommand(IFormattedText cmd, @Optional int delay)`  
 
 Features and description.  
 
