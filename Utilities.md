@@ -97,7 +97,7 @@ Features and description.
 ```
 --
 
-#### Working with ID's
+#### Working with item ID's
 > `String` `getItemStackID(IItemStack itemstack)`  
 > `String` `getOreDictEntryID(IOreDictEntry entry)`  
 > 
