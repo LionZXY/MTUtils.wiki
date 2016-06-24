@@ -77,7 +77,9 @@ Features and description.
 
 ```java
 // Usage example
-*
+val Magnetite = "870 - Magnetite - Fe3O4 - Fe, Au" as IFormattedText;
+
+
 ```
 --
 
