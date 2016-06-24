@@ -82,8 +82,10 @@ Features and description.
 --
 
 #### Commands execution
-> `void` `executeCommand(String cmd)`  
-> `void` `executeCommand(IFormattedText cmd)`  
+> `boolean` `isNull(IItemStack object)`  
+> `boolean` `isNull(IOreDictEntry object)`  
+> `boolean` `isNull(IIngredient object)`  
+> `boolean` `isNull(Object object)`  
 
 Features and description.  
 
