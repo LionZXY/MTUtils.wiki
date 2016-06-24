@@ -112,9 +112,12 @@ Features and description.
 ```
 --
 
-#### Commands execution
-> `void` `executeCommand(String cmd)`  
-> `void` `executeCommand(IFormattedText cmd)`  
+#### IDK, functions
+> `IItemStack[]` `getCrossMatch(IOreDictEntry... oreDictEntries)`  
+> `boolean` `eqItemStack(IItemStack... stacks)`  
+> 
+> `boolean` `eqModID(IItemStack... stacks)`  
+> `boolean` `eqItemID(IItemStack... stacks)`  
 
 Features and description.  
 
