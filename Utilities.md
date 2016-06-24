@@ -81,7 +81,7 @@ Features and description.
 ```
 --
 
-#### Commands execution
+#### Null check
 > `boolean` `isNull(IItemStack object)`  
 > `boolean` `isNull(IOreDictEntry object)`  
 > `boolean` `isNull(IIngredient object)`  
@@ -95,9 +95,14 @@ Features and description.
 ```
 --
 
-#### Commands execution
-> `void` `executeCommand(String cmd)`  
-> `void` `executeCommand(IFormattedText cmd)`  
+#### Working with ID's
+> `String` `getItemStackID(IItemStack itemstack)`  
+> `String` `getOreDictEntryID(IOreDictEntry entry)`  
+> 
+> `IItemStack` `getItemStackFromString(String in)`  
+> `IItemStack` `getItemStackFromString(IFormattedText in)`  
+> `IOreDictEntry` `getOreDictEntryFromString(String in)`  
+> `IOreDictEntry` `getOreDictEntryFromString(IFormattedText in)`  
 
 Features and description.  
 
