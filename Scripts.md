@@ -22,7 +22,7 @@
 Let's see some examples. (ну и фразочка) 
 
 --
-#### String to int
+### String to int
 > `int` `StringToInt(String)`  
 > `int` `StringToInt(IFormattedText)`  
 > `int` `FormattedTextToInt(IFormattedText)`  
@@ -34,7 +34,7 @@ Features and description.
 *
 ```
 --
-#### String to float
+### String to float
 > `float` `StringToFloat(String)`  
 > `float` `FormattedTextToFloat(String)`  
 
@@ -47,7 +47,7 @@ b = Utils.StringToFloat("2.4");
 ````
 
 --
-#### int to String
+### int to String
 > `String` `intToString(int)`  
 
 Features and description. Most common use - nbt & tooltips:  
@@ -69,7 +69,7 @@ val str = Utils.intToString(-4.8) as String; // Returns integer part: "-4".
 ```
 
 --
-#### float to String
+### float to String
 > `String` `floatToString(float)`  
 
 Features and description.  
@@ -81,7 +81,7 @@ b = Utils.floatToString(2.4);
 ```
 
 --
-#### IFormattedText to String
+### IFormattedText to String
 > `String` `FormattedTextToString(IFormattedText)`  
 
 Features and description. Reasons to use:  
@@ -110,7 +110,7 @@ recipes.addShapeless(
 ```
 
 --
-#### IMCFormattedString to String
+### IMCFormattedString to String
 > `String` `FormattedStringToString(IMCFormattedString)`  
 
 Features and description.  
